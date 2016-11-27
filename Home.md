@@ -1,7 +1,7 @@
 # Introduction
 This short library is used for automatic differentiaton which can be used later in other things, like building neural networks, optimization solvers that use differentiations. This library's aim is to be mainly easy to write code with. Performance is also important but that comes second. For now a sample usage is here:
-
-`	// basic usage
+`
+	// basic usage
 	// suppose we want to maximize A = xy
 	// we have the constraint      2x + y = 2400
 	// this can be rewritten as    A = xy - error
