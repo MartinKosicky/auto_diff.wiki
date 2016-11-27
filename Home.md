@@ -28,3 +28,5 @@ This short library is used for automatic differentiaton which can be used later 
 	std::cout << "x = " << x.Calc() << std::endl;
 	std::cout << "y = " << y.Calc() << std::endl;
 	std::cout << "constraint error = " << error.Calc() << std::endl;
+
+Most important operation is the A.GetGradBy(x) which calculates the dA/dx
