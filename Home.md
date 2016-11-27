@@ -1,6 +1,6 @@
 # Introduction
 This short library is used for automatic differentiaton which can be used later in other things, like building neural networks, optimization solvers that use differentiations. This library's aim is to be mainly easy to write code with. Performance is also important but that comes second. For now a sample usage is here:
-`
+
 	// basic usage
 	// suppose we want to maximize A = xy
 	// we have the constraint      2x + y = 2400
@@ -27,4 +27,4 @@ This short library is used for automatic differentiaton which can be used later 
 
 	std::cout << "x = " << x.Calc() << std::endl;
 	std::cout << "y = " << y.Calc() << std::endl;
-	std::cout << "constraint error = " << error.Calc() << std::endl;`
+	std::cout << "constraint error = " << error.Calc() << std::endl;
